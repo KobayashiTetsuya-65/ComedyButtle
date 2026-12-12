@@ -1,0 +1,3 @@
+[submodule "Content/Submodule_ComedyAction"]
+	path = Content/Submodule_ComedyAction
+	url = https://github.com/KobayashiTetsuya-65/Submodule_Comedy.git
